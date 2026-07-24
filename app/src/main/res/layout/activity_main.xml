@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A182A"
+    tools:context=".MainActivity">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/app_logo"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/txtTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="100dp"/>
+
+    <!-- CINEMAX -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CINEMAX"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/txtDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter your registered&#10;Phone Number to Sign Up"
+        android:textAlignment="center"
+        android:textColor="#9B9B9B"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/txtTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Sign Up Button -->
+    <Button
+        android:id="@+id/btnSignup"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="50dp"
+        android:text="Sign Up"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#25C8D9"
+        app:layout_constraintTop_toBottomOf="@id/txtDesc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <!-- Login -->
+    <LinearLayout
+        android:id="@+id/loginLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/btnSignup"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I already have an account? "
+            android:textColor="#A0A0A0"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/txtLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textColor="#22C7D8"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:id="@+id/lineLeft"
+        android:layout_width="90dp"
+        android:layout_height="1dp"
+        android:background="#555555"
+        app:layout_constraintTop_toBottomOf="@id/loginLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="45dp"
+        android:layout_marginStart="40dp"/>
+
+    <TextView
+        android:id="@+id/txtOr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Or Sign up with"
+        android:textColor="#9B9B9B"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/loginLayout"
+        app:layout_constraintStart_toEndOf="@id/lineLeft"
+        android:layout_marginTop="35dp"
+        android:layout_marginStart="10dp"/>
+
+    <View
+        android:id="@+id/lineRight"
+        android:layout_width="90dp"
+        android:layout_height="1dp"
+        android:background="#555555"
+        app:layout_constraintTop_toBottomOf="@id/loginLayout"
+        app:layout_constraintStart_toEndOf="@id/txtOr"
+        android:layout_marginTop="45dp"
+        android:layout_marginStart="10dp"/>
+
+    <!-- Google -->
+    <ImageButton
+        android:id="@+id/googleBtn"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/circle_bg"
+        android:padding="18dp"
+        android:src="@drawable/ic_google"
+        android:scaleType="centerInside"
+        app:layout_constraintTop_toBottomOf="@id/txtOr"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="55dp"/>
+
+    <!-- Apple -->
+    <ImageButton
+        android:id="@+id/appleBtn"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/circle_bg"
+        android:padding="18dp"
+        android:src="@drawable/ic_apple"
+        android:scaleType="centerInside"
+        app:layout_constraintTop_toBottomOf="@id/txtOr"
+        app:layout_constraintStart_toEndOf="@id/googleBtn"
+        android:layout_marginStart="35dp"/>
+
+    <!-- Facebook -->
+    <ImageButton
+        android:id="@+id/facebookBtn"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/circle_bg"
+        android:padding="18dp"
+        android:src="@drawable/ic_facebook"
+        android:scaleType="centerInside"
+        app:layout_constraintTop_toBottomOf="@id/txtOr"
+        app:layout_constraintStart_toEndOf="@id/appleBtn"
+        android:layout_marginStart="35dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
